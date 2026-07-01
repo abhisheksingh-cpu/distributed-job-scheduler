@@ -40,8 +40,8 @@ Those three questions — leader election, crash recovery, and duplicate prevent
               ┌──────────────────┴───────────────────┐
               ▼                                       ▼
      ┌─────────────────┐                  ┌─────────────────┐
-     │    Worker 1      │                  │    Worker 2      │
-     │  (processes jobs)│                  │  (processes jobs)│
+     │    Worker 1     │                  │   Worker 2      │
+     │ (processes jobs)│                  │ (processes jobs)│
      └─────────────────┘                  └─────────────────┘
 ```
 
